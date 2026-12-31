@@ -1,0 +1,40 @@
+﻿@import "tailwindcss";
+@import "./styles/tokens.css";
+.btn-dynamic {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 240ms ease,
+    background-color 200ms ease,
+    border-color 200ms ease;
+}
+
+.btn-dynamic::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translateX(-120%) skewX(-18deg);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.28),
+    transparent
+  );
+  transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.btn-dynamic:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px -8px rgba(11, 138, 82, 0.45);
+}
+
+.btn-dynamic:hover::before {
+  transform: translateX(130%) skewX(-18deg);
+}
+
+.btn-dynamic:active {
+  transform: translateY(0) scale(0.97);
+  box-shadow: 0 4px 12px -4px rgba(6, 43, 79, 0.35);
+}

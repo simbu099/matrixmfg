@@ -1,0 +1,98 @@
+:root {
+  --navy: #062b4f;
+  --industrial-blue: #0b5394;
+  --emerald: #0b8a52;
+  --fresh-green: #4cd483;
+  --ice-blue: #eef6fc;
+  --ink: #14263a;
+  --white: #ffffff;
+
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-sans: 'Inter', 'Noto Sans Tamil', system-ui, sans-serif;
+--font-heading: 'Poppins', 'Noto Sans Tamil', system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--white);
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-heading);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  @keyframes heroReveal {
+  0% {
+    filter: blur(8px);
+    transform: scale(1.08);
+  }
+  100% {
+    filter: blur(0);
+    transform: scale(1);
+  }
+}
+
+@keyframes globeFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.btn-dynamic {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 240ms ease,
+    background-color 200ms ease,
+    border-color 200ms ease;
+}
+
+.btn-dynamic::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translateX(-120%) skewX(-18deg);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.28),
+    transparent
+  );
+  transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.btn-dynamic:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px -8px rgba(11, 138, 82, 0.45);
+}
+
+.btn-dynamic:hover::before {
+  transform: translateX(130%) skewX(-18deg);
+}
+
+
+
+.btn-dynamic:active {
+  transform: translateY(0) scale(0.97);
+  box-shadow: 0 4px 12px -4px rgba(6, 43, 79, 0.35);
+}
+}

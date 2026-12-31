@@ -1,0 +1,55 @@
+:root {
+  --navy: #062b4f;
+  --industrial-blue: #0b5394;
+  --emerald: #0b8a52;
+  --fresh-green: #4cd483;
+  --ice-blue: #eef6fc;
+  --ink: #14263a;
+  --white: #ffffff;
+
+  --font-heading: 'Poppins', 'Noto Sans Tamil', sans-serif;
+  --font-body: 'Inter', 'Noto Sans Tamil', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--white);
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-heading);
+}
+
+@keyframes heroReveal {
+  0% {
+    filter: blur(8px);
+    transform: scale(1.08);
+  }
+  100% {
+    filter: blur(0);
+    transform: scale(1);
+  }
+}
+
+@keyframes globeFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

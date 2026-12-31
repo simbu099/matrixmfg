@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Rajesh Kumar",
+    "role": "Procurement Manager",
+    "quote": "MatrixMFG delivers exceptional quality and support. A reliable partner for our business.",
+    "image": "/images/client-rajesh.png"
+  },
+  {
+    "name": "Priya Sharma",
+    "role": "Operations Head",
+    "quote": "Innovative solutions and on-time delivery. Highly recommended!",
+    "image": "/images/client-priya.png"
+  },
+  {
+    "name": "David Wilson",
+    "role": "Global Buyer",
+    "quote": "Outstanding service and professional approach.",
+    "image": "/images/client-david.png"
+  }
+]
