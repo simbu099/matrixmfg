@@ -1,3 +1,4 @@
+﻿import { assetUrl } from '../../utils/assetUrl';
 export interface NavItem {
   label: string;
   to: string;
@@ -34,7 +35,7 @@ export const SITE_INFO = {
   email: 'info@matrixmfg.com',
   location: 'Chennai, Tamil Nadu',
   footerNote: 'Driving innovation, delivering quality and building a sustainable future.',
-  copyright: '© 2026 MatrixMFG. All Rights Reserved.',
+  copyright: 'Â© 2026 MatrixMFG. All Rights Reserved.',
 };
 
 export const NAV_ITEMS: NavItem[] = [
@@ -71,7 +72,7 @@ export const HERO_SLIDES = [
     titleHighlight: 'Smarter Future',
     description:
       'Delivering high-quality products with advanced technology and sustainable practices.',
-    image: '/images/hero-factory.png',
+    image: assetUrl('images/hero-factory.png'),
   },
   {
     badge: 'Precision Engineering at Scale',
@@ -79,7 +80,7 @@ export const HERO_SLIDES = [
     titleHighlight: 'Peak Reliability',
     description:
       'ISO-aligned workflows, automated lines, and strict inspection from raw feed to dispatch.',
-    image: '/images/about-building.png',
+    image: assetUrl('images/about-building.png'),
   },
   {
     badge: 'Low-Impact Industrial Growth',
@@ -87,7 +88,7 @@ export const HERO_SLIDES = [
     titleHighlight: 'Global Buyers',
     description:
       'Recyclable polymers, energy-conscious machining, and dependable lead times.',
-    image: '/images/contact-bg.png',
+    image: assetUrl('images/contact-bg.png'),
   },
 ];
 
@@ -96,7 +97,7 @@ export const PRODUCTS: ProductItem[] = [
     id: 'plastic',
     title: 'Plastic Products',
     subtitle: 'Durable & Reliable',
-    image: '/images/product-plastic.png',
+    image: assetUrl('images/product-plastic.png'),
     spec: 'High-grade injection-molded resins and industrial enclosures.',
     to: '/products#plastic',
   },
@@ -104,7 +105,7 @@ export const PRODUCTS: ProductItem[] = [
     id: 'metal',
     title: 'Metal Products',
     subtitle: 'High Strength',
-    image: '/images/product-metal.png',
+    image: assetUrl('images/product-metal.png'),
     spec: 'Extruded rods, bars, and corrosion-resistant structural alloys.',
     to: '/products#metal',
   },
@@ -112,7 +113,7 @@ export const PRODUCTS: ProductItem[] = [
     id: 'industrial',
     title: 'Industrial Components',
     subtitle: 'Precision Engineered',
-    image: '/images/product-industrial.png',
+    image: assetUrl('images/product-industrial.png'),
     spec: 'CNC-machined housings and tight-tolerance assemblies.',
     to: '/products#industrial',
   },
@@ -120,7 +121,7 @@ export const PRODUCTS: ProductItem[] = [
     id: 'custom',
     title: 'Custom Fabrication',
     subtitle: 'Tailored Solutions',
-    image: '/images/product-custom.png',
+    image: assetUrl('images/product-custom.png'),
     spec: 'Short-run tooling, color matching, and OEM contract builds.',
     to: '/products#custom',
   },
@@ -130,25 +131,25 @@ export const PROCESS_STEPS: ProcessStep[] = [
   {
     step: '01',
     title: 'Raw Materials',
-    image: '/images/process-raw.png',
+    image: assetUrl('images/process-raw.png'),
     summary: 'Verified polymers and alloys audited on arrival.',
   },
   {
     step: '02',
     title: 'Processing',
-    image: '/images/process-processing.png',
+    image: assetUrl('images/process-processing.png'),
     summary: 'Automated molding, forming, and precision machining.',
   },
   {
     step: '03',
     title: 'Quality Check',
-    image: '/images/process-quality.png',
+    image: assetUrl('images/process-quality.png'),
     summary: 'Dimensional, stress, and batch compliance testing.',
   },
   {
     step: '04',
     title: 'Final Products',
-    image: '/images/process-final.png',
+    image: assetUrl('images/process-final.png'),
     summary: 'Protected export packaging and on-schedule dispatch.',
   },
 ];
@@ -165,18 +166,18 @@ export const TESTIMONIALS: TestimonialItem[] = [
     role: 'Procurement Manager',
     quote:
       'MatrixMFG delivers exceptional quality and support. A reliable partner for our business.',
-    image: '/images/client-rajesh.png',
+    image: assetUrl('images/client-rajesh.png'),
   },
   {
     name: 'Priya Sharma',
     role: 'Operations Head',
     quote: 'Innovative solutions and on-time delivery. Highly recommended!',
-    image: '/images/client-priya.png',
+    image: assetUrl('images/client-priya.png'),
   },
   {
     name: 'David Wilson',
     role: 'Global Buyer',
     quote: 'Outstanding service and professional approach.',
-    image: '/images/client-david.png',
+    image: assetUrl('images/client-david.png'),
   },
 ];

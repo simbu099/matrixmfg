@@ -1,3 +1,4 @@
+﻿import { assetUrl } from '../../utils/assetUrl';
 import { ArrowRight, CheckCircle2, ShieldCheck } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import ContactSection from '../components/ContactSection';
@@ -11,7 +12,7 @@ function PageBanner({ title, subtitle }: { title: string; subtitle: string }) {
     <section className="bg-[var(--navy)] text-white py-14 lg:py-16 border-b border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-2">
         <p className="text-xs font-semibold uppercase tracking-wider text-[var(--fresh-green)]">
-          {SITE_INFO.brand} — {SITE_INFO.tagline}
+          {SITE_INFO.brand} â€” {SITE_INFO.tagline}
         </p>
         <h1 className="font-heading font-bold text-3xl sm:text-5xl">{title}</h1>
         <p className="text-sm sm:text-base text-white/80 max-w-2xl">{subtitle}</p>
@@ -61,7 +62,7 @@ export function AboutPage() {
           </div>
           <div className="lg:col-span-6">
             <img
-              src="/images/about-building.png"
+              src=assetUrl('images/about-building.png')
               alt="MatrixMFG headquarters and plant"
               className="rounded-3xl shadow-lg w-full h-80 object-cover"
             />
@@ -237,7 +238,7 @@ export function SustainabilityPage() {
           </div>
           <div className="lg:col-span-5">
             <img
-              src="/images/eco-globe.png"
+              src=assetUrl('images/eco-globe.png')
               alt="Sustainable operations globe"
               className="rounded-3xl shadow-lg w-full h-72 object-cover"
             />
@@ -260,11 +261,11 @@ export function ContactPage() {
         <section className="py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
           <div className="rounded-2xl border border-slate-200 p-6">
             <h2 className="font-heading font-semibold text-[var(--navy)]">Working Hours</h2>
-            <p className="text-[var(--ink)]/75 mt-2">Mon – Sat: 9:00 AM – 6:30 PM IST</p>
+            <p className="text-[var(--ink)]/75 mt-2">Mon â€“ Sat: 9:00 AM â€“ 6:30 PM IST</p>
           </div>
           <div className="rounded-2xl border border-slate-200 p-6">
             <h2 className="font-heading font-semibold text-[var(--navy)]">Direct Desk</h2>
-            <p className="text-[var(--ink)]/75 mt-2">{SITE_INFO.phone} · {SITE_INFO.email}</p>
+            <p className="text-[var(--ink)]/75 mt-2">{SITE_INFO.phone} Â· {SITE_INFO.email}</p>
           </div>
           <div className="rounded-2xl border border-slate-200 p-6">
             <h2 className="font-heading font-semibold text-[var(--navy)]">Plant Location</h2>

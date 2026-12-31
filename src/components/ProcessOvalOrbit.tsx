@@ -1,3 +1,4 @@
+﻿import { assetUrl } from '../../utils/assetUrl';
 import { ArrowRight, Pause, Play } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
@@ -14,25 +15,25 @@ const DEFAULT_STAGES: ProcessStage[] = [
     id: 'raw',
     title: 'Raw Materials',
     subtitle: 'Grade-verified alloys & polymers',
-    image: '/images/process-raw.png',
+    image: assetUrl('images/process-raw.png'),
   },
   {
     id: 'processing',
     title: 'Processing',
     subtitle: 'CNC & automated molding lines',
-    image: '/images/process-processing.png',
+    image: assetUrl('images/process-processing.png'),
   },
   {
     id: 'quality',
     title: 'Quality Check',
     subtitle: 'Optical & tolerance inspection',
-    image: '/images/process-quality.png',
+    image: assetUrl('images/process-quality.png'),
   },
   {
     id: 'final',
     title: 'Final Products',
     subtitle: 'Export-ready batch dispatch',
-    image: '/images/process-final.png',
+    image: assetUrl('images/process-final.png'),
   },
 ];
 
@@ -167,7 +168,7 @@ export default function ProcessOvalOrbit({
             Our Manufacturing Process
           </h2>
           <p className="text-sm sm:text-base text-white/80">
-            From raw materials to exceptional products — with precision and care.
+            From raw materials to exceptional products â€” with precision and care.
           </p>
 
           <div className="rounded-2xl bg-white/8 border border-white/15 p-4 text-left backdrop-blur-sm">
@@ -249,7 +250,7 @@ export default function ProcessOvalOrbit({
                       ? 'border-[var(--fresh-green)] shadow-[0_0_0_6px_rgba(76,212,131,0.22),0_18px_36px_rgba(0,0,0,0.5)]'
                       : 'border-white/35 hover:border-[var(--fresh-green)]/80'
                   }`}
-                  aria-label={`${stage.title} — ${stage.subtitle}`}
+                  aria-label={`${stage.title} â€” ${stage.subtitle}`}
                 >
                   <img
                     src={stage.image}

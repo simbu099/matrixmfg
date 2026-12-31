@@ -1,3 +1,4 @@
+﻿import { assetUrl } from '../../utils/assetUrl';
 import { ArrowRight, Cpu, Leaf, ShieldCheck, Users } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
@@ -32,7 +33,7 @@ export default function AboutSection() {
         <div className="lg:col-span-5 relative">
           <div className="relative rounded-3xl overflow-hidden shadow-xl border border-slate-100 bg-[var(--ice-blue)]">
             <img
-              src="/images/about-building.png"
+              src=assetUrl('images/about-building.png')
               alt="MatrixMFG industrial facility building"
               loading="lazy"
               className="w-full h-80 sm:h-96 object-cover transition-transform duration-700 hover:scale-105"

@@ -1,3 +1,4 @@
+﻿import { assetUrl } from '../../utils/assetUrl';
 import { Award, Clock, Headphones, Leaf } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { STATS } from '../data/siteData';
@@ -104,7 +105,7 @@ export default function WhyChooseSection() {
         <div className="lg:col-span-5 flex justify-center lg:justify-end">
           <div className="relative w-72 sm:w-88 rounded-3xl overflow-hidden shadow-xl border border-emerald-100 animate-[globeFloat_6s_ease-in-out_infinite]">
             <img
-              src="/images/eco-globe.png"
+              src=assetUrl('images/eco-globe.png')
               alt="Sustainable global manufacturing globe"
               loading="lazy"
               className="w-full h-72 sm:h-80 object-cover"

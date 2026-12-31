@@ -1,3 +1,4 @@
+﻿import { assetUrl } from '../../utils/assetUrl';
 import { ArrowRight, CheckCircle2, Mail, MapPin, Phone } from 'lucide-react';
 import { useState } from 'react';
 import type { FormEvent } from 'react';
@@ -39,7 +40,7 @@ export default function ContactSection() {
   return (
     <section className="relative py-16 lg:py-20 overflow-hidden bg-[var(--navy)] text-white">
       <img
-        src="/images/contact-bg.png"
+        src=assetUrl('images/contact-bg.png')
         alt=""
         aria-hidden="true"
         loading="lazy"

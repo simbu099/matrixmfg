@@ -1,3 +1,4 @@
+﻿import { assetUrl } from '../../utils/assetUrl';
 import { useEffect, useState } from 'react';
 import { TESTIMONIALS } from '../data/siteData';
 import type { TestimonialItem } from '../data/siteData';
@@ -29,7 +30,7 @@ export function ClientSaySection() {
 
   // Edit public/testimonials.json to update reviews; siteData.ts is the fallback.
   useEffect(() => {
-    fetch('/testimonials.json', { cache: 'no-cache' })
+    fetch(assetUrl('testimonials.json'), { cache: 'no-cache' })
       .then((res) => (res.ok ? res.json() : Promise.reject(new Error(res.statusText))))
       .then((data: unknown) => {
         const valid = Array.isArray(data) ? data.filter(isReview) : [];
@@ -71,7 +72,7 @@ export function ClientSaySection() {
                   spot ? 'border-[var(--emerald)] shadow-xl md:scale-105' : 'hidden md:block border-slate-200 opacity-70'
                 }`}
               >
-                <blockquote className="text-sm text-[var(--ink)]">“{item.quote}”</blockquote>
+                <blockquote className="text-sm text-[var(--ink)]">â€œ{item.quote}â€</blockquote>
                 <figcaption className="mt-4 flex items-center gap-3">
                   <Avatar key={item.image} item={item} />
                   <span>
@@ -100,3 +101,4 @@ export function ClientSaySection() {
 }
 
 export default ClientSaySection;
+

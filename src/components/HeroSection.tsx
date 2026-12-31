@@ -1,3 +1,4 @@
+﻿import { assetUrl } from '../../utils/assetUrl';
 import { ArrowRight, CalendarCheck, Play, Sparkles } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
@@ -11,7 +12,7 @@ export default function HeroSection() {
   return (
     <section className="relative overflow-hidden bg-[var(--navy)] text-white min-h-[440px] lg:min-h-[500px] flex items-center">
       <img
-        src="/images/hero-factory.png"
+        src=assetUrl('images/hero-factory.png')
         alt="MatrixMFG automated manufacturing facility"
         className="absolute inset-0 w-full h-full object-cover object-center"
       />

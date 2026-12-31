@@ -1,3 +1,4 @@
+﻿import { assetUrl } from '../../utils/assetUrl';
 import { Mail, MapPin, Phone, ArrowUp } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { SITE_INFO } from '../data/siteData';
@@ -49,7 +50,7 @@ export default function Footer() {
           <div className="lg:col-span-1 space-y-4">
             <Link to="/" className="inline-flex items-center gap-2">
               <img
-                src="/images/logo.png"
+                src=assetUrl('images/logo.png')
                 alt={`${SITE_INFO.brand} logo`}
                 className="h-12 w-auto object-contain rounded-lg bg-white p-1.5"
               />
@@ -124,7 +125,7 @@ export default function Footer() {
         </div>
 
         <div className="pt-6 flex flex-wrap items-center justify-between gap-4 text-xs text-white/70">
-          <p>© 2026 MatrixMFG. All Rights Reserved.</p>
+          <p>Â© 2026 MatrixMFG. All Rights Reserved.</p>
           <div className="flex items-center gap-4">
             <Link to="/contact" className="hover:text-white">Privacy Policy</Link>
             <span>|</span>
