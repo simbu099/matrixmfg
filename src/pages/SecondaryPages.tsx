@@ -1,4 +1,4 @@
-﻿import { assetUrl } from '../../utils/assetUrl';
+﻿import { assetUrl } from '../utils/assetUrl';
 import { ArrowRight, CheckCircle2, ShieldCheck } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import ContactSection from '../components/ContactSection';
@@ -276,4 +276,5 @@ export function ContactPage() {
     </Layout>
   );
 }
+
 

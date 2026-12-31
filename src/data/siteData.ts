@@ -1,4 +1,4 @@
-﻿import { assetUrl } from '../../utils/assetUrl';
+﻿import { assetUrl } from '../utils/assetUrl';
 export interface NavItem {
   label: string;
   to: string;
@@ -181,3 +181,4 @@ export const TESTIMONIALS: TestimonialItem[] = [
     image: assetUrl('images/client-david.png'),
   },
 ];
+

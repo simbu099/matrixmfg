@@ -1,4 +1,4 @@
-﻿import { assetUrl } from '../../utils/assetUrl';
+﻿import { assetUrl } from '../utils/assetUrl';
 import { useEffect, useState } from 'react';
 import { TESTIMONIALS } from '../data/siteData';
 import type { TestimonialItem } from '../data/siteData';
@@ -101,4 +101,5 @@ export function ClientSaySection() {
 }
 
 export default ClientSaySection;
+
 

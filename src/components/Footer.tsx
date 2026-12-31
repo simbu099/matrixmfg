@@ -1,4 +1,4 @@
-﻿import { assetUrl } from '../../utils/assetUrl';
+﻿import { assetUrl } from '../utils/assetUrl';
 import { Mail, MapPin, Phone, ArrowUp } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { SITE_INFO } from '../data/siteData';
@@ -145,4 +145,5 @@ export default function Footer() {
     </footer>
   );
 }
+
 

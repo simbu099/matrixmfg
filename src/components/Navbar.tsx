@@ -1,4 +1,4 @@
-﻿import { assetUrl } from '../../utils/assetUrl';
+﻿import { assetUrl } from '../utils/assetUrl';
 import { ArrowRight, ChevronDown, Menu, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
@@ -154,4 +154,5 @@ export default function Navbar() {
     </header>
   );
 }
+
 

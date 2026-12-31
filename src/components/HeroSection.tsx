@@ -1,4 +1,4 @@
-﻿import { assetUrl } from '../../utils/assetUrl';
+﻿import { assetUrl } from '../utils/assetUrl';
 import { ArrowRight, CalendarCheck, Play, Sparkles } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
@@ -72,4 +72,5 @@ export default function HeroSection() {
     </section>
   );
 }
+
 

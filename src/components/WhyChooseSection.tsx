@@ -1,4 +1,4 @@
-﻿import { assetUrl } from '../../utils/assetUrl';
+﻿import { assetUrl } from '../utils/assetUrl';
 import { Award, Clock, Headphones, Leaf } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { STATS } from '../data/siteData';
@@ -116,4 +116,5 @@ export default function WhyChooseSection() {
     </section>
   );
 }
+
 

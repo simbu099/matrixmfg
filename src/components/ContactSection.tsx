@@ -1,4 +1,4 @@
-﻿import { assetUrl } from '../../utils/assetUrl';
+﻿import { assetUrl } from '../utils/assetUrl';
 import { ArrowRight, CheckCircle2, Mail, MapPin, Phone } from 'lucide-react';
 import { useState } from 'react';
 import type { FormEvent } from 'react';
@@ -154,4 +154,5 @@ export default function ContactSection() {
     </section>
   );
 }
+
 

@@ -1,4 +1,4 @@
-﻿import { assetUrl } from '../../utils/assetUrl';
+﻿import { assetUrl } from '../utils/assetUrl';
 import { ArrowRight, Cpu, Leaf, ShieldCheck, Users } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
@@ -95,4 +95,5 @@ export default function AboutSection() {
     </section>
   );
 }
+
 
