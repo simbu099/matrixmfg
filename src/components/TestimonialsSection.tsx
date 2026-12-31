@@ -1,7 +1,7 @@
-﻿import { assetUrl } from '../utils/assetUrl';
-import { useEffect, useState } from 'react';
+﻿import { useEffect, useState } from 'react';
 import { TESTIMONIALS } from '../data/siteData';
 import type { TestimonialItem } from '../data/siteData';
+import { assetUrl } from '../utils/assetUrl';
 
 function isReview(value: unknown): value is TestimonialItem {
   if (typeof value !== 'object' || value === null) return false;
@@ -9,17 +9,24 @@ function isReview(value: unknown): value is TestimonialItem {
   return (['name', 'role', 'quote', 'image'] as const).every((key) => typeof item[key] === 'string');
 }
 
+function resolveImage(src: string): string {
+  if (!src) return '';
+  if (/^(https?:\/\/|data:|blob:)/i.test(src)) return src;
+  return assetUrl(src);
+}
+
 function Avatar({ item }: { item: TestimonialItem }) {
   const [failed, setFailed] = useState(false);
   const initials = item.name.split(' ').map((part) => part[0]).join('').slice(0, 2);
   const base = 'w-14 h-14 rounded-full shrink-0';
+  const src = resolveImage(item.image);
 
-  return failed || !item.image ? (
+  return failed || !src ? (
     <span className={`${base} flex items-center justify-center bg-[var(--industrial-blue)] text-white font-semibold`}>
       {initials}
     </span>
   ) : (
-    <img src={item.image} alt={item.name} onError={() => setFailed(true)} className={`${base} object-cover`} />
+    <img src={src} alt={item.name} onError={() => setFailed(true)} className={`${base} object-cover`} />
   );
 }
 
@@ -72,7 +79,7 @@ export function ClientSaySection() {
                   spot ? 'border-[var(--emerald)] shadow-xl md:scale-105' : 'hidden md:block border-slate-200 opacity-70'
                 }`}
               >
-                <blockquote className="text-sm text-[var(--ink)]">â€œ{item.quote}â€</blockquote>
+                <blockquote className="text-sm text-[var(--ink)]">&ldquo;{item.quote}&rdquo;</blockquote>
                 <figcaption className="mt-4 flex items-center gap-3">
                   <Avatar key={item.image} item={item} />
                   <span>
@@ -101,5 +108,3 @@ export function ClientSaySection() {
 }
 
 export default ClientSaySection;
-
-
