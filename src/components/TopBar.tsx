@@ -1,6 +1,4 @@
-﻿import { Globe, MapPin, Phone } from 'lucide-react';
-import { useLanguage } from '../context/LanguageContext';
-import type { Lang } from '../context/LanguageContext';
+﻿import { MapPin, Phone } from 'lucide-react';
 import { SITE_INFO } from '../data/siteData';
 
 function FacebookIcon() {
@@ -43,8 +41,6 @@ const SOCIAL_LINKS = [
 ];
 
 export default function TopBar() {
-  const { lang, setLang, t } = useLanguage();
-
   return (
     <div className="bg-[var(--navy)] text-white/90 text-xs border-b border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-between gap-4">
@@ -58,38 +54,22 @@ export default function TopBar() {
           </a>
           <span className="hidden sm:inline-flex items-center gap-1.5 text-white/80 whitespace-nowrap">
             <MapPin className="w-3.5 h-3.5 text-[var(--fresh-green)] shrink-0" />
-            <span>{t.location}</span>
+            <span>{SITE_INFO.location}</span>
           </span>
         </div>
 
-        <div className="flex items-center gap-3.5 shrink-0">
-          <div className="hidden sm:flex items-center gap-2.5 text-white/85">
-            {SOCIAL_LINKS.map(({ label, href, Icon }) => (
-              <a
-                key={label}
-                href={href}
-                aria-label={label}
-                title={label}
-                className="inline-flex items-center justify-center rounded-full p-1 hover:text-[var(--fresh-green)] hover:bg-white/10 hover:-translate-y-0.5 active:scale-90 transition-all duration-200"
-              >
-                <Icon />
-              </a>
-            ))}
-          </div>
-
-          <label className="inline-flex items-center gap-1 bg-white/10 hover:bg-white/15 rounded-full px-2.5 py-0.5 cursor-pointer transition-colors">
-            <Globe className="w-3 h-3 text-[var(--fresh-green)]" />
-            <select
-              value={lang}
-              onChange={(e) => setLang(e.target.value as Lang)}
-              aria-label="Language selector"
-              className="bg-transparent text-white text-[11px] font-medium focus:outline-none cursor-pointer"
+        <div className="flex items-center gap-2.5 text-white/85 shrink-0">
+          {SOCIAL_LINKS.map(({ label, href, Icon }) => (
+            <a
+              key={label}
+              href={href}
+              aria-label={label}
+              title={label}
+              className="inline-flex items-center justify-center rounded-full p-1 hover:text-[var(--fresh-green)] hover:bg-white/10 hover:-translate-y-0.5 active:scale-90 transition-all duration-200"
             >
-              <option value="EN" className="text-[var(--navy)]">EN</option>
-              <option value="HI" className="text-[var(--navy)]">HI</option>
-              <option value="TA" className="text-[var(--navy)]">TA</option>
-            </select>
-          </label>
+              <Icon />
+            </a>
+          ))}
         </div>
       </div>
     </div>
