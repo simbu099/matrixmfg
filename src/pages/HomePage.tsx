@@ -1,4 +1,4 @@
-import AboutSection from '../components/AboutSection';
+﻿import AboutSection from '../components/AboutSection';
 import ContactSection from '../components/ContactSection';
 import HeroSection from '../components/HeroSection';
 import Layout from '../components/Layout';

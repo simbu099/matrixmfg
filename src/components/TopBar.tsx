@@ -1,4 +1,4 @@
-import { Globe, MapPin, Phone } from 'lucide-react';
+﻿import { Globe, MapPin, Phone } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import type { Lang } from '../context/LanguageContext';
 import { SITE_INFO } from '../data/siteData';

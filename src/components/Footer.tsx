@@ -50,7 +50,7 @@ export default function Footer() {
           <div className="lg:col-span-1 space-y-4">
             <Link to="/" className="inline-flex items-center gap-2">
               <img
-                src=assetUrl('images/logo.png')
+                src={assetUrl('images/logo.png')}
                 alt={`${SITE_INFO.brand} logo`}
                 className="h-12 w-auto object-contain rounded-lg bg-white p-1.5"
               />
@@ -145,3 +145,4 @@ export default function Footer() {
     </footer>
   );
 }
+

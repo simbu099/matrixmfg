@@ -1,4 +1,4 @@
-import { ArrowRight, CheckCircle2, X } from 'lucide-react';
+﻿import { ArrowRight, CheckCircle2, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import type { FormEvent } from 'react';
 import { SITE_INFO } from '../data/siteData';

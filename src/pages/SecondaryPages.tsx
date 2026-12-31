@@ -62,7 +62,7 @@ export function AboutPage() {
           </div>
           <div className="lg:col-span-6">
             <img
-              src=assetUrl('images/about-building.png')
+              src={assetUrl('images/about-building.png')}
               alt="MatrixMFG headquarters and plant"
               className="rounded-3xl shadow-lg w-full h-80 object-cover"
             />
@@ -238,7 +238,7 @@ export function SustainabilityPage() {
           </div>
           <div className="lg:col-span-5">
             <img
-              src=assetUrl('images/eco-globe.png')
+              src={assetUrl('images/eco-globe.png')}
               alt="Sustainable operations globe"
               className="rounded-3xl shadow-lg w-full h-72 object-cover"
             />
@@ -276,3 +276,4 @@ export function ContactPage() {
     </Layout>
   );
 }
+

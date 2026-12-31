@@ -1,4 +1,4 @@
-import { ArrowRight } from 'lucide-react';
+﻿import { ArrowRight } from 'lucide-react';
 import { Fragment } from 'react';
 import { Link } from 'react-router-dom';
 import { PROCESS_STEPS } from '../data/siteData';
@@ -12,7 +12,7 @@ export default function ProcessFlow() {
             Our Manufacturing Process
           </h2>
           <p className="text-sm sm:text-base text-white/80 leading-relaxed">
-            From raw materials to exceptional products — with precision and care.
+            From raw materials to exceptional products â€” with precision and care.
           </p>
           <Link
             to="/manufacturing"

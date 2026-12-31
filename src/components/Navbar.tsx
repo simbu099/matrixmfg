@@ -44,7 +44,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 flex items-center justify-between gap-4">
         <Link to="/" className="flex items-center shrink-0" aria-label={SITE_INFO.brand}>
           <img
-            src=assetUrl('images/logo.png')
+            src={assetUrl('images/logo.png')}
             alt={`${SITE_INFO.brand} logo`}
             className="h-10 sm:h-11 w-auto object-contain"
           />
@@ -154,3 +154,4 @@ export default function Navbar() {
     </header>
   );
 }
+

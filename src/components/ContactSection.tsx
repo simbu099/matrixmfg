@@ -40,7 +40,7 @@ export default function ContactSection() {
   return (
     <section className="relative py-16 lg:py-20 overflow-hidden bg-[var(--navy)] text-white">
       <img
-        src=assetUrl('images/contact-bg.png')
+        src={assetUrl('images/contact-bg.png')}
         alt=""
         aria-hidden="true"
         loading="lazy"
@@ -154,3 +154,4 @@ export default function ContactSection() {
     </section>
   );
 }
+
